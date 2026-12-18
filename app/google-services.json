@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "302673481427",
+    "project_id": "orbitong-471db",
+    "storage_bucket": "orbitong-471db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:302673481427:android:a84e04a1de2d079202ce26",
+        "android_client_info": {
+          "package_name": "com.example.orbitong"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBavIvUkmmkfBfWrNfTuadUYfmd4Ry_Xro"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
